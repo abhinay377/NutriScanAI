@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#15563b">
+<title>NutriScan AI - Explore dishes</title>
+<link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body data-page="explore" data-title="Explore dishes" data-sub="Every dish, with your personal verdict">
+<main>
+  <section class="card">
+    <input id="q" class="full" type="search" placeholder="Search dishes…" aria-label="Search dishes">
+    <div class="row"><div id="filters" class="chips grow"></div><span id="count" class="muted small"></span></div>
+  </section>
+  <div id="grid" class="cards"></div>
+</main>
+<script src="/static/js/common.js"></script>
+<script src="/static/js/explore.js"></script>
+</body>
+</html>

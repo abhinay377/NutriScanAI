@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#15563b">
+<title>NutriScan AI - Compare foods</title>
+<link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body data-page="compare" data-title="Compare foods" data-sub="Which one is better for you?">
+<main>
+  <section class="card">
+    <div class="row">
+      <input id="a" list="dishes" class="grow" placeholder="Food 1, e.g. Idli" autocomplete="off" aria-label="Food 1">
+      <input id="b" list="dishes" class="grow" placeholder="Food 2, e.g. Biryani" autocomplete="off" aria-label="Food 2">
+      <input id="c" list="dishes" class="grow" placeholder="Food 3 (optional)" autocomplete="off" aria-label="Food 3">
+      <datalist id="dishes"></datalist><button id="go" class="btn" type="button">Compare</button>
+    </div>
+  </section>
+  <section id="out"></section>
+</main>
+<script src="/static/js/common.js"></script>
+<script src="/static/js/compare.js"></script>
+</body>
+</html>

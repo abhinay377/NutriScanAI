@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#15563b">
+<title>NutriScan AI - Your health conditions</title>
+<link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body data-page="profile" data-title="Your health conditions" data-sub="Step 1 · Choose one or more. We check every food against them.">
+<main>
+  <section class="card">
+    <input id="filter" class="full" type="search" placeholder="Search conditions…" aria-label="Search conditions">
+    <div id="diseases" class="cards" role="group" aria-label="Health conditions"></div>
+    <p id="status" class="muted small" role="status">Loading…</p>
+  </section>
+  <div class="cta"><div class="row">
+    <span id="count" class="grow muted">None selected</span>
+    <button id="next" class="btn" type="button" disabled>Continue</button>
+  </div></div>
+</main>
+<script src="/static/js/common.js"></script>
+<script src="/static/js/profile.js"></script>
+</body>
+</html>

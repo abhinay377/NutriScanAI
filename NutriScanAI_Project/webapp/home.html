@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#15563b">
+<title>NutriScan AI - Home</title>
+<link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body data-page="home" data-title="Home" data-sub="Your health dashboard">
+<main>
+  <section class="hero">
+    <h2 id="hello">Welcome</h2>
+    <p id="mineText">Every food is checked against:</p>
+    <div id="mine" class="chips"></div>
+    <div class="row"><a id="edit" class="btn ghost" href="/">Edit conditions</a></div>
+  </section>
+  <div class="tiles quick">
+    <a class="tile" href="/scan"><span class="ic" data-i="scan"></span><b>Scan a food</b><span class="muted small">Photo or search: can you eat it?</span></a>
+    <a class="tile" href="/explore"><span class="ic" data-i="explore"></span><b>Explore dishes</b><span class="muted small">Browse every dish with your verdicts</span></a>
+    <a class="tile" href="/compare"><span class="ic" data-i="scale"></span><b>Compare foods</b><span class="muted small">Pick the better of two or three</span></a>
+    <a class="tile" href="/history"><span class="ic" data-i="history"></span><b>History</b><span class="muted small">Everything you checked</span></a>
+  </div>
+  <div class="tiles" style="margin-top:14px">
+    <section class="card" style="margin:0"><h2>Your checks</h2>
+      <div class="row"><div id="donut" class="donut"><span id="donutN">0</span></div><div id="legend" class="chips" style="flex-direction:column"></div></div></section>
+    <section class="card" style="margin:0"><h2>What we watch for you</h2><ul id="watch" class="muted" style="padding-left:1.1em;margin:0"></ul></section>
+  </div>
+  <section class="card"><div class="row"><h2 class="grow" style="margin:0">Recent checks</h2><a href="/history">See all</a></div><div id="recent" class="list"></div></section>
+</main>
+<script src="/static/js/common.js"></script>
+<script src="/static/js/home.js"></script>
+</body>
+</html>
